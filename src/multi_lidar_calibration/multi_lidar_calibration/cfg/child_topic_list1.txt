@@ -1,0 +1,46 @@
+右雷达：
+/livox/lidar_192_168_8_142
+初始设置：-4.6 -1.5 3.0 -1.5708 0.0 3.14159
+配准结果：
+Normal Distributions Transform converged:1 score: 140.204 prob:0.288787
+transformation from livox_frame to livox_frame
+This transformation can be replicated using:
+rosrun tf static_transform_publisher -5.00201 -1.26794 0.928364  1.54867 -3.13888 0.305653 /livox_frame /livox_frame 10
+Corresponding transformation matrix:
+
+  -0.022124   -0.953435    0.300785    -5.00201
+  -0.999752   0.0202817 -0.00924632    -1.26794
+ 0.00271533   -0.300915   -0.953647    0.928364
+          0           0           0           1
+
+
+左雷达：
+/livox/lidar_192_168_8_112
+初始设置：-4.6 1.5 3.0 1.5708 0.0 3.14159
+配准结果：
+Normal Distributions Transform converged:1 score: 212.321 prob:0.259808
+transformation from livox_frame to livox_frame
+This transformation can be replicated using:
+rosrun tf static_transform_publisher -4.94622  1.34658 0.824191    1.5332 0.0174415   2.84204 /livox_frame /livox_frame 10
+Corresponding transformation matrix:
+
+ 0.0375834   0.954987   0.294258   -4.94622
+  0.999141 -0.0307723 -0.0277445    1.34658
+-0.0174406   0.295048  -0.955323   0.824191
+         0          0          0          1
+
+
+后前雷达：
+/livox/lidar_192_168_8_142
+初始设置：-4.6 -1.5 3.0 -1.5708 0.0 3.14159
+配准结果：
+Normal Distributions Transform converged:1 score: 388.084 prob:0
+transformation from livox_frame to livox_frame
+This transformation can be replicated using:
+rosrun tf static_transform_publisher -5.5    0    3 3.14159      -0 1.04719 /livox_frame /livox_frame 10
+Corresponding transformation matrix:
+
+          -1 -1.26761e-06  2.19552e-06         -5.5
+ 2.53518e-06    -0.500007     0.866022            0
+           0     0.866022     0.500007            3
+           0            0            0            1

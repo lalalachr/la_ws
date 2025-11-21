@@ -1,0 +1,78 @@
+  #参数加载对应 loadparams.h/loadparams.cpp，若修改params.yaml对应修改加载函数即可
+  
+topics:
+    parent_pc_topic: "/livox/lidar_192_168_8_122"  # 前
+    rear_pc_topic: "/livox/lidar_192_168_8_116"   # 后
+    left_pc_topic: "/livox/lidar_192_168_8_112"   # 左
+    right_pc_topic: "/livox/lidar_192_168_8_142"  # 右
+
+    frame_id: "livox_frame"
+
+# 地面分割参数
+plane_distance_threshold: 0.7
+voxel_leaf_size: 0.15
+
+# 内边界（车身滤除）
+internal_bounds:
+    x_min: -6
+    x_max: 0.5
+    y_min: -3
+    y_max: 3.0
+    z_min: -1
+    z_max: 8.0
+
+# cpc_to_ppc_rear:
+#     x: -5.5
+#     y: 0
+#     z: 0.9
+#     roll: 0.0 
+#     pitch: 1.04717
+#     yaw: 3.14159  
+
+
+# cpc_to_ppc_left:
+#     x: -4.94622
+#     y: 1.34658
+#     z: 0.824191
+#     roll: 2.84204
+#     pitch: 0.0174415
+#     yaw: 1.5332
+
+
+# cpc_to_ppc_right:           # 右雷达至前雷达                                                       
+#     x: -5.00201
+#     y: -1.26794
+#     z: 0.928364
+#     roll: 0.305653  
+#     pitch: -3.13888    
+#     yaw: 1.54867  
+
+cpc_to_ppc_right:           # 右雷达 -> 前雷达 (r to f)
+  x: -5.305000
+  y: -1.184000
+  z: 1.287000
+  roll: -2.829335
+  pitch: 0.009006
+  yaw: -1.595816
+
+cpc_to_ppc_left:            # 左雷达 -> 前雷达 (l to f)
+  x: -5.113000
+  y: 1.368000
+  z: 0.842000
+  roll: 2.826171
+  pitch: 0.007006
+  yaw: 1.522737
+
+cpc_to_ppc_rear:            # 后雷达 -> 前雷达 (b to f)
+  x: -5.279000
+  y: -1.221000
+  z: 1.190000
+  roll: 0.0
+  pitch: 1.10717
+  yaw: 3.14159
+    
+
+output_dir: "/home/lala/la_ws/src/object_detection/data"  # PCD 保存目录
+  
+save_flag: false #true false
+

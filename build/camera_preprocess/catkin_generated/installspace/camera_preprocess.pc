@@ -1,0 +1,8 @@
+prefix=/home/lala/la_ws/install
+
+Name: camera_preprocess
+Description: Description of camera_preprocess
+Version: 0.0.0
+Cflags: 
+Libs: -L${prefix}/lib 
+Requires: 

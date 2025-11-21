@@ -1,0 +1,8 @@
+prefix=/home/lala/la_ws/devel
+
+Name: container_detect
+Description: Description of container_detect
+Version: 0.0.0
+Cflags: 
+Libs: -L${prefix}/lib 
+Requires: 

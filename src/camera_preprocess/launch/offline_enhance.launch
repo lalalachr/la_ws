@@ -1,0 +1,6 @@
+<launch>
+    <node pkg="camera_preprocess" type="offline_enhance.py" name="offline_image_enhance" output="screen">
+        <param name="image_dir" value="/home/lala/la_ws/src/camera_preprocess/data/pre"/>
+        <param name="output_dir" value="/home/lala/la_ws/src/camera_preprocess/data/offline_enhance"/>
+    </node>
+</launch>

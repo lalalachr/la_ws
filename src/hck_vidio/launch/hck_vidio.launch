@@ -1,0 +1,4 @@
+<launch>
+        <node pkg="hck_vidio" type="hck_vidio" name="hck_video_recorder" output="screen" />
+        
+</launch>

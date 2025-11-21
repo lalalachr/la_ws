@@ -1,0 +1,42 @@
+<launch>
+  <arg name="mode" default="camera"/>          <!-- camera | video | image -->
+  <arg name="show_result" default="true"/>
+
+  <arg name="model_path" default="$(find keyhole_detector)/model/best2.pt"/>
+  <arg name="camera_url" default="rtsp://192.168.8.19/stream1"/>
+  <arg name="video_path"  default="/home/lala/la_ws/src/keyhole_detector/test/keyhole1.mp4"/>
+  <arg name="image_path"  default="$(find keyhole_detector)/test/3.jpg"/>
+
+  <!-- 模板 & ROI 参数 -->
+  <arg name="use_template" default="true"/>
+  <arg name="template_path" default="/home/lala/la_ws/src/keyhole_detector/test/lockfoot_template.png"/>
+  <arg name="tm_threshold" default="0.65"/>
+  <!-- 下面ROI按你画面微调 -->
+  <arg name="roi_x" default="473"/>
+  <arg name="roi_y" default="2"/>
+  <arg name="roi_w" default="243"/>
+  <arg name="roi_h" default="161"/>
+
+  <node pkg="keyhole_detector" type="keyhole_detector_node.py" name="keyhole_detector_node" output="screen">
+    <param name="model_path" value="$(arg model_path)"/>
+    <param name="mode" value="$(arg mode)"/>
+    <param name="camera_url" value="$(arg camera_url)"/>
+    <param name="video_path" value="$(arg video_path)"/>
+    <param name="image_path" value="$(arg image_path)"/>
+    <param name="show_result" value="$(arg show_result)"/>
+
+    <param name="use_template" value="$(arg use_template)"/>
+    <param name="template_path" value="$(arg template_path)"/>
+    <param name="tm_threshold" value="$(arg tm_threshold)"/>
+
+    <param name="display_scale" value="0.8"/>
+    <!-- 或使用固定宽高 -->
+    <!-- <param name="display_width" value="960"/> -->
+    <!-- <param name="display_height" value="540"/> -->
+
+    <param name="roi_x" value="$(arg roi_x)"/>
+    <param name="roi_y" value="$(arg roi_y)"/>
+    <param name="roi_w" value="$(arg roi_w)"/>
+    <param name="roi_h" value="$(arg roi_h)"/>
+  </node>
+</launch>

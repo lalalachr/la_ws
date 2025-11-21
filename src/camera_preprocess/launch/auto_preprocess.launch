@@ -1,0 +1,32 @@
+<launch>
+
+  <!-- 输入模式：image / video / camera -->
+  <param name="mode" value="image"/>
+
+  <!-- image 模式 -->
+  <param name="image_path" value="$(find camera_preprocess)/sample_images/test.jpg"/>
+
+  <!-- video 模式 -->
+  <param name="video_path" value="/home/lala/video/test.mp4"/>
+
+  <!-- camera 模式（RTSP） -->
+  <param name="camera_url" value="rtsp://192.168.8.20/stream1"/>
+
+  <!-- 标定参数 -->
+  <param name="K_path" value="$(find camera_preprocess)/config/K.npy"/>
+  <param name="D_path" value="$(find camera_preprocess)/config/D.npy"/>
+  <param name="scale"  value="1.0"/>
+
+  <!-- 模块开关（想看哪个开哪个） -->
+  <param name="use_undistort"  value="true"/>
+  <param name="use_CLAHE"      value="true"/>
+  <param name="use_gamma"      value="true"/>
+  <param name="use_white"      value="true"/>
+  <param name="use_bilateral"  value="true"/>
+  <param name="use_temporal"   value="false"/>
+
+  <node pkg="camera_preprocess"
+        type="auto_preprocess.py"
+        name="auto_preprocess"
+        output="screen"/>
+</launch>

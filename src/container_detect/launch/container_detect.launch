@@ -1,0 +1,30 @@
+<launch>
+  <!-- 启动container_detect节点 -->
+    <node pkg="container_detect" type="container_detect" name="container_detect" output="screen">
+      <!-- 设置PCD文件路径和输出目录 -->
+      <param name="pcd_file" value="/home/lala/data/aiv_data/aiv_pcd/0.pcd" />
+      <param name="output_dir" value="/home/lala/data/output" />
+      <!-- 体视滤波参数 -->
+      <param name="voxel_leaf_size" value="0.1" />
+      <!-- 地面分割参数 -->
+      <param name="plane_distance_threshold" value="0.5" />
+      <!-- 聚类参数 -->
+      <param name="cluster_tolerance" value="0.5" />
+      <param name="min_cluster_size" value="100" />
+      <param name="max_cluster_size" value="100000" />
+      <!-- 集装箱尺寸过滤参数 -->
+      <param name="min_length" value="-100.0" />
+      <param name="max_length" value="100.0" />
+      <param name="min_width" value="-100.0" />
+      <param name="max_width" value="100.0" />
+      <param name="min_height" value="-100.0" />
+      <param name="max_height" value="100.0" />
+      
+      <param name="lalala" value="5" />      
+
+  </node>
+  
+
+  <!-- 启动RViz以可视化结果（可选，当前注释掉） -->
+  <!-- <node pkg="rviz" type="rviz" name="rviz" args="-d $(find container_detect)/rviz/container_detect.rviz" /> -->
+</launch>

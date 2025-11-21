@@ -1,0 +1,7 @@
+<launch>
+
+<node name="pc_preprocession" pkg="object_detection" type="pc_preprocession" output="screen">
+    <rosparam command="load" file="$(find object_detection)/config/config.yaml" />
+</node>
+
+</launch>

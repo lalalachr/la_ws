@@ -1,0 +1,58 @@
+<launch>
+  <!-- SocketCAN 接口名，可改为 slcan0 等 -->
+  <arg name="can_if" default="can0" />
+
+  <!-- 可选：对接收开启的ID做开关（键可用十进制或0x十六进制） -->
+  <!--
+  <rosparam ns="can_receiver_node" subst_value="true">
+    rx_enable:
+      0x10: true
+      0x11: true
+      0x13: true
+      0x18: true
+      0x21: true
+      0x22: true
+      0x24: true
+      0x32: true
+      0x33: true
+      0x34: true
+      0x35: true
+      0x36: true
+      0x37: true
+  </rosparam>
+  -->
+
+  <node pkg="forklift_can" type="can_driver_vendor" name="can_driver_vendor" output="screen">
+    <param name="device_type" value="4"/>
+    <param name="device_index" value="0"/>
+    <param name="can_index" value="0"/>
+    <param name="heartbeat_hz" value="20"/>
+  </node>
+
+  <!-- 键盘控制节点 -->
+  <node pkg="forklift_can" type="keyboard_controller" name="keyboard_controller" output="screen">
+    <rosparam command="load" file="/home/lala/la_ws/src/forklift_can/config/key_mappings.yaml" />
+  </node>
+
+
+  <!-- <node pkg="forklift_can" type="can_receiver_vendor" name="can_receiver_vendor" output="screen">
+    <param name="device_type" value="4"/>
+    <param name="device_index" value="0"/>
+    <param name="can_index" value="0"/>
+  </node>
+
+  <node pkg="forklift_can" type="can_sender_vendor" name="can_sender_vendor" output="screen">
+    <param name="device_type" value="4"/>
+    <param name="device_index" value="0"/>
+    <param name="can_index" value="0"/>
+    <param name="heartbeat_hz" value="20"/>
+  </node> -->
+
+  <!-- <node pkg="forklift_can" type="can_receiver_node" name="can_receiver_node" output="screen">
+    <param name="can_if" value="$(arg can_if)" />
+  </node> -->
+
+  <!-- <node pkg="forklift_can" type="can_sender_node" name="can_sender_node" output="screen">
+    <param name="can_if" value="$(arg can_if)" />
+  </node> -->
+</launch>

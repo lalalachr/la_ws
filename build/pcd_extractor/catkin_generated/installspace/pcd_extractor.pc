@@ -1,0 +1,8 @@
+prefix=/home/lala/la_ws/install
+
+Name: pcd_extractor
+Description: Description of pcd_extractor
+Version: 0.0.0
+Cflags: 
+Libs: -L${prefix}/lib 
+Requires: 

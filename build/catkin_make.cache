@@ -1,0 +1,2 @@
+camera_preprocess:container_detect:forklift_can:hck_vidio:keyhole_detector:livox_ros_driver2:multi_lidar_calibration/multi_lidar_calibration:object_detection:pcd_extractor
+-DCATKIN_DEVEL_PREFIX=/home/lala/la_ws/devel -DCMAKE_INSTALL_PREFIX=/home/lala/la_ws/install -G Unix Makefiles

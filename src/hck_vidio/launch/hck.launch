@@ -1,0 +1,27 @@
+<launch>
+    <node pkg="hck_vidio" type="hck_pic" name="hck_pic" output="screen">
+        <!-- 相机1 -->
+        <param name="camera1_enabled" value="flase" />
+        <param name="camera1_save_path" value="/home/lala/images/室内相机/" />
+        <!-- 相机2 -->
+        <param name="camera2_enabled" value="true" />
+        <param name="camera2_save_path" value="/home/lala/data/532A/images/左锁孔/" />
+        <!-- 相机3 -->
+        <param name="camera3_enabled" value="true" />
+        <param name="camera3_save_path" value="/home/lala/data/532A/images/右锁孔/" />
+        <!-- 相机4 -->
+        <param name="camera4_enabled" value="flase" />
+        <param name="camera4_save_path" value="/home/lala/images/箱号识别/" />
+        <!-- 相机5 -->
+        <param name="camera5_enabled" value="flase" />
+        <param name="camera5_save_path" value="/media/lala/5DEC-BAF6/lalala/532A/images/吊具前/" />
+        <!-- 相机6 -->
+        <param name="camera6_enabled" value="flase" />
+        <param name="camera6_save_path" value="/home/lala/data/532A/images/左下锁孔/" />
+        <!-- 相机7 -->
+        <param name="camera7_enabled" value="flase" />
+        <param name="camera7_save_path" value="/home/lala/data/532A/images/右下锁孔/" />
+
+         <param name="lalala" value="5" />       
+    </node>
+</launch> 

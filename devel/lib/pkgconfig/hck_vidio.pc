@@ -1,0 +1,8 @@
+prefix=/home/lala/la_ws/devel
+
+Name: hck_vidio
+Description: Description of hck_vidio
+Version: 0.0.0
+Cflags: 
+Libs: -L${prefix}/lib 
+Requires: 

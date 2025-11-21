@@ -1,0 +1,8 @@
+prefix=/home/lala/la_ws/install
+
+Name: forklift_can
+Description: Description of forklift_can
+Version: 0.0.0
+Cflags: -I${prefix}/include
+Libs: -L${prefix}/lib 
+Requires: roscpp std_msgs message_runtime

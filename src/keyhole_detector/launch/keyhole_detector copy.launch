@@ -1,0 +1,20 @@
+<launch>
+  <!-- 参数区 -->
+  <arg name="mode" default="video" />  <!-- 可选: camera / video / image -->
+  <arg name="show_result" default="true" />
+
+  <arg name="model_path" default="/home/lala/la_ws/src/keyhole_detector/model/best.pt" />
+  <arg name="camera_url" default="rtsp://192.168.8.19/stream1" />
+  <arg name="video_path" default="/home/lala/la_ws/src/keyhole_detector/test/3.mp4" />  
+  <arg name="image_path" default="/home/lala/la_ws/src/keyhole_detector/test/2.jpg" />
+
+  <!-- 启动检测节点 -->
+  <node pkg="keyhole_detector" type="keyhole_detector_node.py" name="keyhole_detector_node" output="screen">
+    <param name="model_path" value="$(arg model_path)" />
+    <param name="mode" value="$(arg mode)" />
+    <param name="camera_url" value="$(arg camera_url)" />
+    <param name="video_path" value="$(arg video_path)" />
+    <param name="image_path" value="$(arg image_path)" />
+    <param name="show_result" value="$(arg show_result)" />
+  </node>
+</launch>

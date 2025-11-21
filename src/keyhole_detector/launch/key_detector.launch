@@ -1,0 +1,22 @@
+<launch>
+  <arg name="mode" default="video"/>  <!-- 可选: camera / video / image -->
+  <arg name="show_result" default="true"/>
+
+  <arg name="model_path" default="/home/lala/la_ws/src/keyhole_detector/model/bestkey.pt"/>
+  <arg name="camera_url" default="rtsp://192.168.8.20/stream1"/>
+  <arg name="video_path" default="/home/lala/la_ws/src/keyhole_detector/test/key3.mp4"/>
+  <arg name="image_path" default="/home/lala/la_ws/src/keyhole_detector/test/key_532A_1559.jpg"/>
+
+  <node pkg="keyhole_detector" type="key_detector_node.py" name="key_detector_node" output="screen">
+    <param name="model_path" value="$(arg model_path)" />
+    <param name="mode" value="$(arg mode)" />
+    <param name="camera_url" value="$(arg camera_url)" />
+    <param name="video_path" value="$(arg video_path)" />
+    <param name="image_path" value="$(arg image_path)" />
+    <param name="show_result" value="$(arg show_result)" />
+    <param name="display_scale" value="0.5"/> <!-- 新增 -->
+    <!-- 或者使用固定尺寸 -->
+    <!-- <param name="display_width" value="960"/> -->
+    <!-- <param name="display_height" value="540"/> -->
+  </node>
+</launch>

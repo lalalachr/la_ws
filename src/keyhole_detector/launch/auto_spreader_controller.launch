@@ -1,0 +1,78 @@
+<launch>
+  <!-- 模式：camera / video -->
+  <arg name="down_mode" default="camera"/>
+  <arg name="up_mode"   default="camera"/>
+
+  <!-- 下视源（水平） -->
+  <arg name="down_camera_url" default="rtsp://admin:a1234567@192.168.8.19/Streaming/Channels/101"/>
+  <arg name="down_video_path" default="/home/lala/la_ws/src/keyhole_detector/test/autokeyhole.mp4"/>
+  <arg name="down_model_path" default="/home/lala/la_ws/src/keyhole_detector/model/best2.pt"/>
+
+  <!-- 上视源（垂直） -->
+  <arg name="up_camera_url" default="rtsp://admin:a1234567@192.168.8.15/Streaming/Channels/101"/>
+  <arg name="up_video_path" default="/home/lala/la_ws/src/keyhole_detector/test/autokey.mp4"/>
+  <arg name="up_model_path" default="/home/lala/la_ws/src/keyhole_detector/model/bestkey.pt"/>
+
+  <!-- 显示 -->
+  <arg name="show_result" default="true"/>
+  <arg name="display_scale" default="0.8"/>
+
+  <!-- 模板匹配（下视锁脚） -->
+  <arg name="use_template" default="true"/>
+  <arg name="template_path" default="/home/lala/la_ws/src/keyhole_detector/test/lockfoot_template.png"/>
+  <arg name="tm_threshold" default="0.65"/>
+  <arg name="roi_x" default="473"/>
+  <arg name="roi_y" default="2"/>
+  <arg name="roi_w" default="243"/>
+  <arg name="roi_h" default="161"/>
+
+  <!-- 零点偏移与完成区间 -->
+  <arg name="dx_offset" default="-20.0"/>   <!-- 下锁孔偏移 -->
+  <arg name="dy_offset" default="-140.0"/>  <!-- 上锁孔偏移 -->
+  <arg name="dx_window" default="20.0"/>    <!-- 水平完成区间 -->
+  <arg name="dy_window" default="20.0"/>    <!-- 垂直完成区间 -->
+  <arg name="stable_frames_needed" default="5"/> <!-- 稳定帧防抖 -->
+
+  <arg name="control_rate_hz" default="20.0"/>
+
+  <!-- 模式：自动/键盘 -->
+  <arg name="use_keyboard" default="false"/>
+  <arg name="keyboard_topic" default="/key_input"/>
+
+  <node pkg="keyhole_detector" type="auto_spreader_controller.py" name="auto_spreader_controller" output="screen">
+    <!-- 视频源与模型 -->
+    <param name="down_mode" value="$(arg down_mode)"/>
+    <param name="up_mode" value="$(arg up_mode)"/>
+    <param name="down_camera_url" value="$(arg down_camera_url)"/>
+    <param name="down_video_path" value="$(arg down_video_path)"/>
+    <param name="down_model_path" value="$(arg down_model_path)"/>
+    <param name="up_camera_url" value="$(arg up_camera_url)"/>
+    <param name="up_video_path" value="$(arg up_video_path)"/>
+    <param name="up_model_path" value="$(arg up_model_path)"/>
+
+    <!-- 显示 -->
+    <param name="show_result" value="$(arg show_result)"/>
+    <param name="display_scale" value="$(arg display_scale)"/>
+
+    <!-- 模板匹配 -->
+    <param name="use_template" value="$(arg use_template)"/>
+    <param name="template_path" value="$(arg template_path)"/>
+    <param name="tm_threshold" value="$(arg tm_threshold)"/>
+    <param name="roi_x" value="$(arg roi_x)"/>
+    <param name="roi_y" value="$(arg roi_y)"/>
+    <param name="roi_w" value="$(arg roi_w)"/>
+    <param name="roi_h" value="$(arg roi_h)"/>
+
+    <!-- 偏移与区间 -->
+    <param name="dx_offset" value="$(arg dx_offset)"/>
+    <param name="dy_offset" value="$(arg dy_offset)"/>
+    <param name="dx_window" value="$(arg dx_window)"/>
+    <param name="dy_window" value="$(arg dy_window)"/>
+    <param name="stable_frames_needed" value="$(arg stable_frames_needed)"/>
+
+    <!-- 运行参数 -->
+    <param name="control_rate_hz" value="$(arg control_rate_hz)"/>
+    <param name="use_keyboard" value="$(arg use_keyboard)"/>
+    <param name="keyboard_topic" value="$(arg keyboard_topic)"/>
+  </node>
+</launch>

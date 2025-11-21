@@ -1,0 +1,77 @@
+  #参数加载对应 loadparams.h/loadparams.cpp，若修改params.yaml对应修改加载函数即可
+  
+topics:                                 #订阅 lidar 点云话题
+    parent_pc_topic: "/livox/lidar_192_168_8_122"
+    child_pc_topic: "/livox/lidar_192_168_8_116"
+
+    frame_id: "livox_frame"        #预处理后坐标系
+ 
+
+# cpc_to_ppc:           # 右雷达至前雷达                                                       
+#     x: -5.00201
+#     y: -1.26794
+#     z: 0.928364
+#     roll: 0.305653  
+#     pitch: -3.13888    
+#     yaw: 1.54867  
+
+# cpc_to_ppc:           # 左雷达至前雷达                                                       
+#     x: -4.94622
+#     y: 1.34658
+#     z: 0.824191
+#     roll: 2.84204  
+#     pitch: 0.0174415
+#     yaw: 1.5332   
+
+cpc_to_ppc:           # 后雷达至前雷达                                                       
+    x: -5.5
+    y: 0
+    z: 3.0
+    roll: 0.0 
+    pitch: 1.04717
+    yaw: 3.14159   
+
+
+internal_bounds:  #内边界
+    x_min: -0.5
+    x_max: 6.0
+    y_min: -4.4
+    y_max: 2
+    z_min: -2.3
+    z_max: 8.0
+  
+save_flag: true
+
+sensor_height: 2.0
+mode: "czm"
+verbose: false   # To check effect of uprightness/elevation/flatness
+visualize: true  # Ground Likelihood Estimation is visualized
+
+# Ground Plane Fitting parameters
+num_iter: 3             # Number of iterations for ground plane estimation using PCA.
+num_lpr: 20             # Maximum number of points to be selected as lowest points representative.
+num_min_pts: 10         # Minimum number of points to be estimated as ground plane in each patch.
+th_seeds: 0.3           # threshold for lowest point representatives using in initial seeds selection of ground points.
+th_dist: 0.125          # threshold for thickenss of ground.
+th_seeds_v: 0.25        # threshold for lowest point representatives using in initial seeds selection of vertical structural points.
+th_dist_v: 0.1          # threshold for thickenss of vertical structure.
+max_r: 45.0             # max_range of ground estimation area
+# min_r: 3.0              # min_range of ground estimation area
+min_r: 5.0              # min_range of ground estimation area
+uprightness_thr: 0.707  # threshold of uprightness using in Ground Likelihood Estimation(GLE). Please refer paper for more information about GLE.
+
+adaptive_seed_selection_margin: -1.2 # The points below the adaptive_seed_selection_margin * sensor_height are filtered
+czm:
+    num_zones: 4
+    # num_sectors_each_zone: [16, 24, 32, 16]
+    num_sectors_each_zone: [12, 20, 28, 16]
+    mum_rings_each_zone: [3, 4, 4, 2]
+    elevation_thresholds:  [0.0, 0.0, 0.0, 0.0] # threshold of elevation for each ring using in GLE. Those values are updated adaptively.
+    flatness_thresholds:  [0.0, 0.0, 0.0, 0.0]  # threshold of flatness for each ring using in GLE. Those values are updated adaptively.
+
+enable_RNR : true
+enable_RVPF : true
+enable_TGR : true
+
+RNR_ver_angle_thr : -15.0 # Noise points vertical angle threshold. Downward rays of LiDAR are more likely to generate severe noise points.
+RNR_intensity_thr : 0.2   # Noise points intensity threshold. The reflected points have relatively small intensity than others.
