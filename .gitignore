@@ -1,0 +1,67 @@
+# ROS build folders
+build/
+devel/
+install/
+logs/
+
+# Catkin tools
+.catkin_tools/
+
+# Colcon
+build*/ 
+install*/ 
+log*/
+
+# Bag files (very大，不建议上传)
+*.bag
+*.bag.active
+
+# Node logs
+*.log
+
+# Python 字节码
+__pycache__/
+*.pyc
+*.pyo
+
+# CMake 临时文件
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+*.cmake
+
+# 自动生成文件
+*.swp
+*.swo
+
+# VSCode 
+.vscode/
+
+# CLion
+.idea/
+
+# 模型/大文件
+*.pt
+*.pth
+*.onnx
+*.engine
+*.bin
+
+# 视频文件（GitHub 禁止 >100MB）
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.MP4
+*.AVI
+
+# 图片数据集（如果不希望上传大量图片）
+# *.jpg
+# *.png
+
+# 特定测试目录（你的大文件目录）
+src/keyhole_detector/test/
+
+# Jetson cache
+nv/
+
