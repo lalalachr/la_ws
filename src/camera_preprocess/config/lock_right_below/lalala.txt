@@ -1,0 +1,44 @@
+吊具右下相机：
+[INFO] [1764142640.712303]: Found 74 images, start detecting corners...
+[WARN] [1764142658.396187]: Chessboard NOT detected in /home/lala/la_ws/src/camera_preprocess/data/offline_cali/lock_right_below/lock_right_below_11.jpg
+[WARN] [1764142684.564977]: Chessboard NOT detected in /home/lala/la_ws/src/camera_preprocess/data/offline_cali/lock_right_below/lock_right_below_2.jpg
+[WARN] [1764142722.623714]: Chessboard NOT detected in /home/lala/la_ws/src/camera_preprocess/data/offline_cali/lock_right_below/lock_right_below_27.jpg
+[WARN] [1764142736.487706]: Chessboard NOT detected in /home/lala/la_ws/src/camera_preprocess/data/offline_cali/lock_right_below/lock_right_below_3.jpg
+[WARN] [1764142746.877140]: Chessboard NOT detected in /home/lala/la_ws/src/camera_preprocess/data/offline_cali/lock_right_below/lock_right_below_30.jpg
+[WARN] [1764142753.705162]: Chessboard NOT detected in /home/lala/la_ws/src/camera_preprocess/data/offline_cali/lock_right_below/lock_right_below_31.jpg
+[WARN] [1764142760.208725]: Chessboard NOT detected in /home/lala/la_ws/src/camera_preprocess/data/offline_cali/lock_right_below/lock_right_below_32.jpg
+[WARN] [1764142766.732369]: Chessboard NOT detected in /home/lala/la_ws/src/camera_preprocess/data/offline_cali/lock_right_below/lock_right_below_33.jpg
+[WARN] [1764142774.035010]: Chessboard NOT detected in /home/lala/la_ws/src/camera_preprocess/data/offline_cali/lock_right_below/lock_right_below_34.jpg
+[WARN] [1764142779.208012]: Chessboard NOT detected in /home/lala/la_ws/src/camera_preprocess/data/offline_cali/lock_right_below/lock_right_below_35.jpg
+[WARN] [1764142783.599829]: Chessboard NOT detected in /home/lala/la_ws/src/camera_preprocess/data/offline_cali/lock_right_below/lock_right_below_36.jpg
+[WARN] [1764142787.841971]: Chessboard NOT detected in /home/lala/la_ws/src/camera_preprocess/data/offline_cali/lock_right_below/lock_right_below_37.jpg
+[WARN] [1764142792.577112]: Chessboard NOT detected in /home/lala/la_ws/src/camera_preprocess/data/offline_cali/lock_right_below/lock_right_below_38.jpg
+[WARN] [1764142806.344192]: Chessboard NOT detected in /home/lala/la_ws/src/camera_preprocess/data/offline_cali/lock_right_below/lock_right_below_4.jpg
+[WARN] [1764142814.495399]: Chessboard NOT detected in /home/lala/la_ws/src/camera_preprocess/data/offline_cali/lock_right_below/lock_right_below_41.jpg
+[WARN] [1764142820.473852]: Chessboard NOT detected in /home/lala/la_ws/src/camera_preprocess/data/offline_cali/lock_right_below/lock_right_below_43.jpg
+[WARN] [1764142827.775387]: Chessboard NOT detected in /home/lala/la_ws/src/camera_preprocess/data/offline_cali/lock_right_below/lock_right_below_44.jpg
+[WARN] [1764142835.142063]: Chessboard NOT detected in /home/lala/la_ws/src/camera_preprocess/data/offline_cali/lock_right_below/lock_right_below_45.jpg
+[WARN] [1764142854.573558]: Chessboard NOT detected in /home/lala/la_ws/src/camera_preprocess/data/offline_cali/lock_right_below/lock_right_below_5.jpg
+[WARN] [1764142887.416916]: Chessboard NOT detected in /home/lala/la_ws/src/camera_preprocess/data/offline_cali/lock_right_below/lock_right_below_55.jpg
+[WARN] [1764142895.673866]: Chessboard NOT detected in /home/lala/la_ws/src/camera_preprocess/data/offline_cali/lock_right_below/lock_right_below_57.jpg
+[WARN] [1764142901.168233]: Chessboard NOT detected in /home/lala/la_ws/src/camera_preprocess/data/offline_cali/lock_right_below/lock_right_below_58.jpg
+[WARN] [1764142906.522632]: Chessboard NOT detected in /home/lala/la_ws/src/camera_preprocess/data/offline_cali/lock_right_below/lock_right_below_59.jpg
+[WARN] [1764142919.033719]: Chessboard NOT detected in /home/lala/la_ws/src/camera_preprocess/data/offline_cali/lock_right_below/lock_right_below_6.jpg
+[WARN] [1764142925.867625]: Chessboard NOT detected in /home/lala/la_ws/src/camera_preprocess/data/offline_cali/lock_right_below/lock_right_below_67.jpg
+[WARN] [1764142930.507581]: Chessboard NOT detected in /home/lala/la_ws/src/camera_preprocess/data/offline_cali/lock_right_below/lock_right_below_68.jpg
+[WARN] [1764142944.218493]: Chessboard NOT detected in /home/lala/la_ws/src/camera_preprocess/data/offline_cali/lock_right_below/lock_right_below_7.jpg
+[WARN] [1764142948.721314]: Chessboard NOT detected in /home/lala/la_ws/src/camera_preprocess/data/offline_cali/lock_right_below/lock_right_below_70.jpg
+[INFO] [1764142953.247041]: Detected corners in 46 images.
+[INFO] [1764142953.248061]: Start fisheye calibration...
+[INFO] [1764142953.718236]: Calibration finished. RMS error = 0.516274
+[INFO] [1764142953.722743]: Saved K.npy and D.npy to /home/lala/la_ws/src/camera_preprocess/config/lock_right_below
+[INFO] [1764142953.723986]: K = 
+[[814.99704079   0.         990.21752639]
+ [  0.         821.39049174 548.75302718]
+ [  0.           0.           1.        ]]
+[INFO] [1764142953.724875]: D = 
+[[ 0.01196252]
+ [-0.12287019]
+ [ 0.19600461]
+ [-0.10770619]]
+[INFO] [1764142953.725689]: Offline calibration finished successfully!

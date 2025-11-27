@@ -1,0 +1,60 @@
+环视后视：
+[INFO] [1764223470.315697]: Found 77 images, start detecting corners...
+[WARN] [1764223478.565630]: Chessboard NOT detected in /home/lala/la_ws/src/camera_preprocess/data/offline_cali/bev_rear/bev_rear10.jpg
+[WARN] [1764223483.299237]: Chessboard NOT detected in /home/lala/la_ws/src/camera_preprocess/data/offline_cali/bev_rear/bev_rear11.jpg
+[WARN] [1764223493.905976]: Chessboard NOT detected in /home/lala/la_ws/src/camera_preprocess/data/offline_cali/bev_rear/bev_rear13.jpg
+[WARN] [1764223503.425870]: Chessboard NOT detected in /home/lala/la_ws/src/camera_preprocess/data/offline_cali/bev_rear/bev_rear14.jpg
+[WARN] [1764223512.537747]: Chessboard NOT detected in /home/lala/la_ws/src/camera_preprocess/data/offline_cali/bev_rear/bev_rear15.jpg
+[WARN] [1764223518.152131]: Chessboard NOT detected in /home/lala/la_ws/src/camera_preprocess/data/offline_cali/bev_rear/bev_rear16.jpg
+[WARN] [1764223526.026508]: Chessboard NOT detected in /home/lala/la_ws/src/camera_preprocess/data/offline_cali/bev_rear/bev_rear17.jpg
+[WARN] [1764223534.268960]: Chessboard NOT detected in /home/lala/la_ws/src/camera_preprocess/data/offline_cali/bev_rear/bev_rear19.jpg
+[WARN] [1764223542.184912]: Chessboard NOT detected in /home/lala/la_ws/src/camera_preprocess/data/offline_cali/bev_rear/bev_rear2.jpg
+[WARN] [1764223545.557706]: Chessboard NOT detected in /home/lala/la_ws/src/camera_preprocess/data/offline_cali/bev_rear/bev_rear20.jpg
+[WARN] [1764223549.152896]: Chessboard NOT detected in /home/lala/la_ws/src/camera_preprocess/data/offline_cali/bev_rear/bev_rear21.jpg
+[WARN] [1764223557.132700]: Chessboard NOT detected in /home/lala/la_ws/src/camera_preprocess/data/offline_cali/bev_rear/bev_rear22.jpg
+[WARN] [1764223563.399152]: Chessboard NOT detected in /home/lala/la_ws/src/camera_preprocess/data/offline_cali/bev_rear/bev_rear23.jpg
+[WARN] [1764223568.748966]: Chessboard NOT detected in /home/lala/la_ws/src/camera_preprocess/data/offline_cali/bev_rear/bev_rear24.jpg
+[WARN] [1764223574.646893]: Chessboard NOT detected in /home/lala/la_ws/src/camera_preprocess/data/offline_cali/bev_rear/bev_rear25.jpg
+[WARN] [1764223580.961683]: Chessboard NOT detected in /home/lala/la_ws/src/camera_preprocess/data/offline_cali/bev_rear/bev_rear26.jpg
+[WARN] [1764223589.449312]: Chessboard NOT detected in /home/lala/la_ws/src/camera_preprocess/data/offline_cali/bev_rear/bev_rear28.jpg
+[WARN] [1764223598.788648]: Chessboard NOT detected in /home/lala/la_ws/src/camera_preprocess/data/offline_cali/bev_rear/bev_rear29.jpg
+[WARN] [1764223604.519179]: Chessboard NOT detected in /home/lala/la_ws/src/camera_preprocess/data/offline_cali/bev_rear/bev_rear3.jpg
+[WARN] [1764223615.639107]: Chessboard NOT detected in /home/lala/la_ws/src/camera_preprocess/data/offline_cali/bev_rear/bev_rear30.jpg
+[WARN] [1764223625.936355]: Chessboard NOT detected in /home/lala/la_ws/src/camera_preprocess/data/offline_cali/bev_rear/bev_rear31.jpg
+[WARN] [1764223635.324639]: Chessboard NOT detected in /home/lala/la_ws/src/camera_preprocess/data/offline_cali/bev_rear/bev_rear32.jpg
+[WARN] [1764223644.758413]: Chessboard NOT detected in /home/lala/la_ws/src/camera_preprocess/data/offline_cali/bev_rear/bev_rear33.jpg
+[WARN] [1764223646.658161]: Chessboard NOT detected in /home/lala/la_ws/src/camera_preprocess/data/offline_cali/bev_rear/bev_rear34.jpg
+[WARN] [1764223648.521500]: Chessboard NOT detected in /home/lala/la_ws/src/camera_preprocess/data/offline_cali/bev_rear/bev_rear35.jpg
+[WARN] [1764223652.322258]: Chessboard NOT detected in /home/lala/la_ws/src/camera_preprocess/data/offline_cali/bev_rear/bev_rear36.jpg
+[WARN] [1764223660.231737]: Chessboard NOT detected in /home/lala/la_ws/src/camera_preprocess/data/offline_cali/bev_rear/bev_rear37.jpg
+[WARN] [1764223669.413483]: Chessboard NOT detected in /home/lala/la_ws/src/camera_preprocess/data/offline_cali/bev_rear/bev_rear39.jpg
+[WARN] [1764223678.755192]: Chessboard NOT detected in /home/lala/la_ws/src/camera_preprocess/data/offline_cali/bev_rear/bev_rear4.jpg
+[WARN] [1764223680.632497]: Chessboard NOT detected in /home/lala/la_ws/src/camera_preprocess/data/offline_cali/bev_rear/bev_rear40.jpg
+[WARN] [1764223694.193393]: Chessboard NOT detected in /home/lala/la_ws/src/camera_preprocess/data/offline_cali/bev_rear/bev_rear41.jpg
+[WARN] [1764223696.048068]: Chessboard NOT detected in /home/lala/la_ws/src/camera_preprocess/data/offline_cali/bev_rear/bev_rear42.jpg
+[WARN] [1764223697.931417]: Chessboard NOT detected in /home/lala/la_ws/src/camera_preprocess/data/offline_cali/bev_rear/bev_rear43.jpg
+[WARN] [1764223699.774827]: Chessboard NOT detected in /home/lala/la_ws/src/camera_preprocess/data/offline_cali/bev_rear/bev_rear44.jpg
+[WARN] [1764223709.356793]: Chessboard NOT detected in /home/lala/la_ws/src/camera_preprocess/data/offline_cali/bev_rear/bev_rear5.jpg
+[WARN] [1764223713.194428]: Chessboard NOT detected in /home/lala/la_ws/src/camera_preprocess/data/offline_cali/bev_rear/bev_rear6.jpg
+[WARN] [1764223715.105705]: Chessboard NOT detected in /home/lala/la_ws/src/camera_preprocess/data/offline_cali/bev_rear/bev_rear61.jpg
+[WARN] [1764223719.409894]: Chessboard NOT detected in /home/lala/la_ws/src/camera_preprocess/data/offline_cali/bev_rear/bev_rear69.jpg
+[WARN] [1764223726.094056]: Chessboard NOT detected in /home/lala/la_ws/src/camera_preprocess/data/offline_cali/bev_rear/bev_rear7.jpg
+[WARN] [1764223729.588579]: Chessboard NOT detected in /home/lala/la_ws/src/camera_preprocess/data/offline_cali/bev_rear/bev_rear72.jpg
+[WARN] [1764223734.641711]: Chessboard NOT detected in /home/lala/la_ws/src/camera_preprocess/data/offline_cali/bev_rear/bev_rear77.jpg
+[WARN] [1764223743.743520]: Chessboard NOT detected in /home/lala/la_ws/src/camera_preprocess/data/offline_cali/bev_rear/bev_rear8.jpg
+[INFO] [1764223744.040835]: Detected corners in 35 images.
+[INFO] [1764223744.041874]: Start fisheye calibration...
+[INFO] [1764223744.389412]: Calibration finished. RMS error = 0.205486
+[INFO] [1764223744.393895]: Saved K.npy and D.npy to /home/lala/la_ws/src/camera_preprocess/config/bev_rear
+[INFO] [1764223744.395107]: K = 
+[[509.78150911   0.         956.13153492]
+ [  0.         509.3041686  539.31671216]
+ [  0.           0.           1.        ]]
+[INFO] [1764223744.396072]: D = 
+[[ 0.12259889]
+ [-0.00518719]
+ [-0.0352893 ]
+ [ 0.01373457]]
+[INFO] [1764223744.396824]: Offline calibration finished successfully!
+[offline_camera_calibration-2] process has finished cleanly
+

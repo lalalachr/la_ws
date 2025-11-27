@@ -1,6 +1,19 @@
 <launch>
-    <node pkg="camera_preprocess" type="offline_enhance.py" name="offline_image_enhance" output="screen">
-        <param name="image_dir" value="/home/lala/la_ws/src/camera_preprocess/data/pre"/>
+    <node pkg="camera_preprocess" type="offline_enhance.py" name="offline_enhance" output="screen">
+
+        <!-- 单张图片输入 -->
+        <param name="use_single_image" value="true"/>
+        <param name="single_image" value="/home/lala/la_ws/src/camera_preprocess/data/pre/gamma.jpg"/>
+
+        <!-- 输出目录 -->
         <param name="output_dir" value="/home/lala/la_ws/src/camera_preprocess/data/offline_enhance"/>
+
+        <!-- 模块开关（随便组合） -->
+        <param name="use_clahe" value="false"/>   # 对比度增强
+        <param name="use_gamma" value="true"/> # Gamma 亮度校正
+        <param name="use_white_balance" value="false"/> # 白平衡校正
+        <param name="use_bilateral" value="false"/>     # 双边滤波
+        <param name="use_temporal_mean" value="false"/>
+
     </node>
 </launch>

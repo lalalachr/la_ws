@@ -1,0 +1,32 @@
+
+吊具前相机标定1：
+[INFO] [1764130854.304964]: Found 40 images, start detecting corners...
+[WARN] [1764130856.718144]: Chessboard NOT detected in /home/lala/la_ws/src/camera_preprocess/data/offline_cali/Forklift_front/forklift_front_14.jpg
+[WARN] [1764130858.612036]: Chessboard NOT detected in /home/lala/la_ws/src/camera_preprocess/data/offline_cali/Forklift_front/forklift_front_16.jpg
+[WARN] [1764130860.323912]: Chessboard NOT detected in /home/lala/la_ws/src/camera_preprocess/data/offline_cali/Forklift_front/forklift_front_17.jpg
+[WARN] [1764130862.392844]: Chessboard NOT detected in /home/lala/la_ws/src/camera_preprocess/data/offline_cali/Forklift_front/forklift_front_18.jpg
+[WARN] [1764130870.909164]: Chessboard NOT detected in /home/lala/la_ws/src/camera_preprocess/data/offline_cali/Forklift_front/forklift_front_2.jpg
+[WARN] [1764130872.046511]: Chessboard NOT detected in /home/lala/la_ws/src/camera_preprocess/data/offline_cali/Forklift_front/forklift_front_20.jpg
+[WARN] [1764130873.327174]: Chessboard NOT detected in /home/lala/la_ws/src/camera_preprocess/data/offline_cali/Forklift_front/forklift_front_21.jpg
+[WARN] [1764130874.699420]: Chessboard NOT detected in /home/lala/la_ws/src/camera_preprocess/data/offline_cali/Forklift_front/forklift_front_22.jpg
+[WARN] [1764130876.122867]: Chessboard NOT detected in /home/lala/la_ws/src/camera_preprocess/data/offline_cali/Forklift_front/forklift_front_23.jpg
+[WARN] [1764130878.460910]: Chessboard NOT detected in /home/lala/la_ws/src/camera_preprocess/data/offline_cali/Forklift_front/forklift_front_29.jpg
+[WARN] [1764130881.040286]: Chessboard NOT detected in /home/lala/la_ws/src/camera_preprocess/data/offline_cali/Forklift_front/forklift_front_31.jpg
+[WARN] [1764130882.141514]: Chessboard NOT detected in /home/lala/la_ws/src/camera_preprocess/data/offline_cali/Forklift_front/forklift_front_34.jpg
+[WARN] [1764130883.421515]: Chessboard NOT detected in /home/lala/la_ws/src/camera_preprocess/data/offline_cali/Forklift_front/forklift_front_35.jpg
+[WARN] [1764130885.133232]: Chessboard NOT detected in /home/lala/la_ws/src/camera_preprocess/data/offline_cali/Forklift_front/forklift_front_36.jpg
+[WARN] [1764130886.478485]: Chessboard NOT detected in /home/lala/la_ws/src/camera_preprocess/data/offline_cali/Forklift_front/forklift_front_37.jpg
+[INFO] [1764130888.367983]: Detected corners in 25 images.
+[INFO] [1764130888.368927]: Start fisheye calibration...
+[INFO] [1764130888.591125]: Calibration finished. RMS error = 1.222911
+[INFO] [1764130888.595253]: Saved K.npy and D.npy to /home/lala/la_ws/src/camera_preprocess/config
+[INFO] [1764130888.601695]: K = 
+[[768.82509995   0.         970.5040873 ]
+ [  0.         767.53238546 549.69777275]
+ [  0.           0.           1.        ]]
+[INFO] [1764130888.602685]: D = 
+[[-0.0239881 ]
+ [ 0.00704834]
+ [-0.00504306]
+ [-0.00371589]]
+[INFO] [1764130888.603509]: Offline calibration finished successfully!

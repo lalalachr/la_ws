@@ -1,0 +1,23 @@
+环视左视相机：
+[INFO] [1764222650.905610]: Found 99 images, start detecting corners...
+[WARN] [1764222660.850960]: Chessboard NOT detected in /home/lala/la_ws/src/camera_preprocess/data/offline_cali/bev_left/bev_left89.jpg
+[WARN] [1764222669.486281]: Chessboard NOT detected in /home/lala/la_ws/src/camera_preprocess/data/offline_cali/bev_left/bev_left96.jpg
+[WARN] [1764222678.515371]: Chessboard NOT detected in /home/lala/la_ws/src/camera_preprocess/data/offline_cali/bev_left/bev_left97.jpg
+[WARN] [1764222680.217592]: Chessboard NOT detected in /home/lala/la_ws/src/camera_preprocess/data/offline_cali/bev_left/bev_left98.jpg
+[WARN] [1764222683.453907]: Chessboard NOT detected in /home/lala/la_ws/src/camera_preprocess/data/offline_cali/bev_left/bev_left99.jpg
+[INFO] [1764222683.455259]: Detected corners in 94 images.
+[INFO] [1764222683.456264]: Start fisheye calibration...
+[INFO] [1764222684.667031]: Calibration finished. RMS error = 0.441215
+[INFO] [1764222684.671601]: Saved K.npy and D.npy to /home/lala/la_ws/src/camera_preprocess/config/bev_left
+[INFO] [1764222684.672919]: K = 
+[[507.7677329    0.         961.77909532]
+ [  0.         507.4673171  536.21566707]
+ [  0.           0.           1.        ]]
+[INFO] [1764222684.673939]: D = 
+[[ 0.13334034]
+ [-0.03674137]
+ [ 0.00042371]
+ [ 0.00042389]]
+[INFO] [1764222684.674802]: Offline calibration finished successfully!
+[offline_camera_calibration-2] process has finished cleanly
+log file: /home/lala/.ros/log/071c4afc-cb55-11f0-9792-b50396821054/offline_camera_calibration-2*.log

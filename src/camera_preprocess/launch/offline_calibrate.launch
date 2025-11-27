@@ -1,9 +1,9 @@
 <launch>
     <node pkg="camera_preprocess" type="offline_calibrate.py" name="offline_camera_calibration" output="screen">
-        <param name="image_dir" value="/home/lala/la_ws/src/camera_preprocess/data/pre_calibrate"/>
-        <param name="output_dir" value="/home/lala/la_ws/src/camera_preprocess/config"/>
-        <param name="checkerboard_x" value="12"/>
-        <param name="checkerboard_y" value="9"/>
-        <param name="square_size" value="0.050"/> <!-- 单位：米，36mm 格子 -->
+        <param name="image_dir" value="/home/lala/la_ws/src/camera_preprocess/data/offline_cali/bev_front"/>
+        <param name="output_dir" value="/home/lala/la_ws/src/camera_preprocess/config/bev_front"/>
+        <param name="checkerboard_x" value="11"/>
+        <param name="checkerboard_y" value="8"/>
+        <param name="square_size" value="0.060"/> <!-- 单位：米，60mm 格子 -->
     </node>
 </launch>

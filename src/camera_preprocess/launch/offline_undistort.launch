@@ -6,17 +6,17 @@
     
     <!-- 输入原始图像 -->
     <param name="image_path"
-           value="$(find camera_preprocess)/sample_images/test_raw.jpg"/>
+           value="/home/lala/la_ws/src/camera_preprocess/data/pre/bev_right.jpg"/>
 
     <!-- 标定结果（由 offline_calibrate.py 生成） -->
     <param name="K_path"
-           value="$(find camera_preprocess)/config/K.npy"/>
+           value="/home/lala/la_ws/src/camera_preprocess/config/bev_rear/K.npy"/>
     <param name="D_path"
-           value="$(find camera_preprocess)/config/D.npy"/>
+           value="/home/lala/la_ws/src/camera_preprocess/config/bev_rear/D.npy"/>
 
     <!-- 输出去畸变图像路径 -->
     <param name="output_path"
-           value="$(find camera_preprocess)/undistort_output/test_raw_undistort.jpg"/>
+           value="/home/lala/la_ws/src/camera_preprocess/data/offline_undistort/bev_right.jpg"/>
 
     <!-- 焦距缩放：1.0 表示使用标定得到的原始视野；
          0.8 可以稍微扩大视野，>1.0 会裁剪更多边缘 -->

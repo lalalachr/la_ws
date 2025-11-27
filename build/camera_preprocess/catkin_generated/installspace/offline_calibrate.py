@@ -21,9 +21,9 @@ def offline_calibrate():
     # --- 参数获取 ---
     img_dir = rospy.get_param("~image_dir", "")
     output_dir = rospy.get_param("~output_dir", "")
-    checkerboard_x = rospy.get_param("~checkerboard_x", 12)    # 内角点列数
-    checkerboard_y = rospy.get_param("~checkerboard_y", 9)     # 内角点行数
-    square_size = rospy.get_param("~square_size", 0.03)        # 单位：米
+    checkerboard_x = rospy.get_param("~checkerboard_x", 11)    # 内角点列数
+    checkerboard_y = rospy.get_param("~checkerboard_y", 8)     # 内角点行数
+    square_size = rospy.get_param("~square_size", 0.06)        # 单位：米
 
     if img_dir == "" or not os.path.exists(img_dir):
         rospy.logerr("Image directory is invalid!")

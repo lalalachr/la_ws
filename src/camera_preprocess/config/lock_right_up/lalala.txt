@@ -1,0 +1,31 @@
+右上锁孔：
+[INFO] [1764144687.053400]: Found 52 images, start detecting corners...
+[WARN] [1764144694.360654]: Chessboard NOT detected in /home/lala/la_ws/src/camera_preprocess/data/offline_cali/lock_right_up/lock_right_up_27.jpg
+[WARN] [1764144695.253703]: Chessboard NOT detected in /home/lala/la_ws/src/camera_preprocess/data/offline_cali/lock_right_up/lock_right_up_28.jpg
+[WARN] [1764144696.154696]: Chessboard NOT detected in /home/lala/la_ws/src/camera_preprocess/data/offline_cali/lock_right_up/lock_right_up_29.jpg
+[WARN] [1764144697.463076]: Chessboard NOT detected in /home/lala/la_ws/src/camera_preprocess/data/offline_cali/lock_right_up/lock_right_up_30.jpg
+[WARN] [1764144698.348525]: Chessboard NOT detected in /home/lala/la_ws/src/camera_preprocess/data/offline_cali/lock_right_up/lock_right_up_31.jpg
+[WARN] [1764144699.473855]: Chessboard NOT detected in /home/lala/la_ws/src/camera_preprocess/data/offline_cali/lock_right_up/lock_right_up_33.jpg
+[WARN] [1764144700.596898]: Chessboard NOT detected in /home/lala/la_ws/src/camera_preprocess/data/offline_cali/lock_right_up/lock_right_up_34.jpg
+[WARN] [1764144701.759657]: Chessboard NOT detected in /home/lala/la_ws/src/camera_preprocess/data/offline_cali/lock_right_up/lock_right_up_35.jpg
+[WARN] [1764144702.886483]: Chessboard NOT detected in /home/lala/la_ws/src/camera_preprocess/data/offline_cali/lock_right_up/lock_right_up_36.jpg
+[WARN] [1764144703.939168]: Chessboard NOT detected in /home/lala/la_ws/src/camera_preprocess/data/offline_cali/lock_right_up/lock_right_up_37.jpg
+[WARN] [1764144704.976477]: Chessboard NOT detected in /home/lala/la_ws/src/camera_preprocess/data/offline_cali/lock_right_up/lock_right_up_38.jpg
+[WARN] [1764144705.786535]: Chessboard NOT detected in /home/lala/la_ws/src/camera_preprocess/data/offline_cali/lock_right_up/lock_right_up_39.jpg
+[WARN] [1764144707.130392]: Chessboard NOT detected in /home/lala/la_ws/src/camera_preprocess/data/offline_cali/lock_right_up/lock_right_up_40.jpg
+[WARN] [1764144710.396805]: Chessboard NOT detected in /home/lala/la_ws/src/camera_preprocess/data/offline_cali/lock_right_up/lock_right_up_46.jpg
+[WARN] [1764144716.063425]: Chessboard NOT detected in /home/lala/la_ws/src/camera_preprocess/data/offline_cali/lock_right_up/lock_right_up_8.jpg
+[INFO] [1764144716.221262]: Detected corners in 37 images.
+[INFO] [1764144716.222323]: Start fisheye calibration...
+[INFO] [1764144716.565695]: Calibration finished. RMS error = 0.936913
+[INFO] [1764144716.570226]: Saved K.npy and D.npy to /home/lala/la_ws/src/camera_preprocess/config/lock_right_up
+[INFO] [1764144716.571474]: K = 
+[[768.72624822   0.         949.7796703 ]
+ [  0.         770.0829003  546.4580578 ]
+ [  0.           0.           1.        ]]
+[INFO] [1764144716.572489]: D = 
+[[-0.00986219]
+ [-0.01010403]
+ [ 0.00025555]
+ [-0.0004782 ]]
+[INFO] [1764144716.573274]: Offline calibration finished successfully!

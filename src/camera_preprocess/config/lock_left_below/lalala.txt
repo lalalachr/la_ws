@@ -1,0 +1,24 @@
+吊具左下相机标定1：
+[INFO] [1764134927.212017]: Found 75 images, start detecting corners...
+[WARN] [1764134937.976702]: Chessboard NOT detected in /home/lala/la_ws/src/camera_preprocess/data/offline_cali/lock_left_below/lock_left_below_16.jpg
+[WARN] [1764134980.453753]: Chessboard NOT detected in /home/lala/la_ws/src/camera_preprocess/data/offline_cali/lock_left_below/lock_left_below_39.jpg
+[WARN] [1764134990.687392]: Chessboard NOT detected in /home/lala/la_ws/src/camera_preprocess/data/offline_cali/lock_left_below/lock_left_below_40.jpg
+[WARN] [1764134998.908102]: Chessboard NOT detected in /home/lala/la_ws/src/camera_preprocess/data/offline_cali/lock_left_below/lock_left_below_41.jpg
+[WARN] [1764135022.345358]: Chessboard NOT detected in /home/lala/la_ws/src/camera_preprocess/data/offline_cali/lock_left_below/lock_left_below_44.jpg
+[WARN] [1764135037.567828]: Chessboard NOT detected in /home/lala/la_ws/src/camera_preprocess/data/offline_cali/lock_left_below/lock_left_below_46.jpg
+[WARN] [1764135056.189278]: Chessboard NOT detected in /home/lala/la_ws/src/camera_preprocess/data/offline_cali/lock_left_below/lock_left_below_49.jpg
+[INFO] [1764135070.112126]: Detected corners in 68 images.
+[INFO] [1764135070.113277]: Start fisheye calibration...
+[INFO] [1764135070.838689]: Calibration finished. RMS error = 0.727102
+[INFO] [1764135070.843260]: Saved K.npy and D.npy to /home/lala/la_ws/src/camera_preprocess/config/lock_left_below
+[INFO] [1764135070.844470]: K = 
+[[545.33410143   0.         650.76785201]
+ [  0.         544.85866125 334.58380969]
+ [  0.           0.           1.        ]]
+[INFO] [1764135070.845404]: D = 
+[[-0.01296998]
+ [-0.0121438 ]
+ [ 0.02255565]
+ [-0.01517343]]
+[INFO] [1764135070.846150]: Offline calibration finished successfully!
+
